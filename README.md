@@ -2,8 +2,6 @@
 
 A modern, kid- and parent-friendly coaching finder for **Patna, Bihar**, built with pure **HTML, CSS, and modular JavaScript** using real institute details sourced from:
 
-- **Nextute**: https://nextute.com/institutes
-- **Edvizo**: https://www.edvizo.com/patna/under-graduation
 
 ## How to Run
 
@@ -17,7 +15,7 @@ No build step or server required — simply double-click `index.html` to open it
 - **Side-by-Side Compare (up to 3 institutes)**: Floating comparison tray and structured table covering fees, batch sizes, localities, and amenities.
 - **3-Step "Help Me Pick" Finder**: Easy guided modal for students and parents unsure where to start.
 - **Saved Shortlist (`localStorage`)**: Bookmark favorite coaching centres and revisit them anytime.
-- **Honest Data Attribution**: Fees, batch sizes, and review notes are shown strictly as published in the Nextute & Edvizo snippets; unlisted fields are marked `"Contact for fees"` / `"Not listed"`.
+- **Honest Data Attribution**: Fees, batch sizes,  review notes are shown strictly as published in the  &  snippets; unlisted fields are marked `"Contact for fees"` / `"Not listed"`.
 
 ## React Migration Guide
 
